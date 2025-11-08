@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_700">#512DA8</color>
+    <color name="purple_500">#673AB7</color>
+    <color name="purple_200">#B39DDB</color>
+    <color name="green">#2E7D32</color>
+    <color name="white">#FFFFFF</color> <!-- you referenced @color/white too -->
+</resources>
